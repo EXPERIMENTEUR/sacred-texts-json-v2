@@ -906,3 +906,7 @@
 {"label": "PEOPLE_GROUP", "pattern": "Arawa"}
 {"label": "PEOPLE_GROUP", "pattern": "Tainui"}
 {"label": "PEOPLE_GROUP", "pattern": "Aotea"}
+{"label": "DEITY", "pattern": "Devas"}
+{"label": "DEITY", "pattern": "Deva"}
+{"label": "PEOPLE_GROUP", "pattern": "Rishis"}
+{"label": "PEOPLE_GROUP", "pattern": "Rishi"}
